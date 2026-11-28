@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#05091d">
+<title>Blox Seas Brasil | Catálogo Gamer</title>
+<style>
+:root{--bg:#030716;--panel:#081437;--blue:#073bff;--cyan:#00c2ff;--line:#194bff;--muted:#aebde0;--white:#f8faff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0,#0a1e67 0,#030716 52%,#02040d 100%);color:var(--white);font-family:Arial,Helvetica,sans-serif}
+button,input{font:inherit}a{color:inherit;text-decoration:none}
+.top{background:linear-gradient(90deg,#073bff,#075dff);text-align:center;padding:10px;font-weight:900;font-size:13px}
+header{position:sticky;top:0;z-index:20;padding:10px 12px;background:#030716eF;backdrop-filter:blur(12px)}
+.nav{max-width:1120px;margin:auto;height:62px;border:1px solid #1749ff;border-radius:40px;background:linear-gradient(100deg,#07133b,#101c60 55%,#0627b8);display:flex;align-items:center;justify-content:space-between;padding:0 13px;box-shadow:0 0 24px #003bff30}
+.nav button{border:0;border-radius:50%;width:38px;height:38px;background:#18285e;color:white;font-size:18px}
+.brand{position:absolute;left:50%;transform:translateX(-50%);font-weight:1000;letter-spacing:1px;text-align:center;font-size:18px;text-shadow:0 2px 10px #00aaff}.brand span{color:#49dfff}.brand small{display:block;font-size:9px;letter-spacing:4px}
+.navright{display:flex;gap:8px;align-items:center}.online{font-size:10px}.online i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#20e68a}
+.wrap{max-width:1100px;margin:auto;padding:0 16px}
+.hero{margin:22px auto 18px;padding:32px 25px;min-height:260px;border:1px solid #164cff;border-radius:20px;background:linear-gradient(100deg,#030819ef,#061a57d9),radial-gradient(circle at 80%,#087bff,#07123a 60%);position:relative;overflow:hidden}
+.hero:after{content:"🌊";position:absolute;right:5%;top:25px;font-size:clamp(90px,18vw,170px);opacity:.2;filter:drop-shadow(0 0 25px #08caff)}
+.hero-inner{position:relative;z-index:1;max-width:650px}.tag{display:inline-block;border:1px solid #2360ff;border-radius:30px;padding:7px 12px;color:#a9eaff;font-size:11px;font-weight:900;background:#071c5d}
+h1{font-size:clamp(34px,6vw,58px);line-height:.98;margin:17px 0 10px;letter-spacing:-1.5px}h1 span{color:#08baff}p{color:#c3cdea;line-height:1.5}
+.search{display:flex;gap:10px;align-items:center;border:1px solid #174cff;background:#050d2c;border-radius:30px;padding:12px 17px;margin:18px 0}.search input{background:transparent;border:0;outline:0;color:white;width:100%}.search input::placeholder{color:#9baad0}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:3px 0 12px}.tabs button{white-space:nowrap;border:1px solid #2049c9;background:#08143c;color:#dbe7ff;border-radius:22px;padding:10px 15px;font-weight:800;font-size:12px}.tabs button.active{background:#073bff;border-color:#4c8cff;color:white}
+.section{margin:25px 0 35px;scroll-margin-top:95px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:10px;margin-bottom:14px}.section-head h2{font-size:23px;margin:0}.section-head p{font-size:12px;margin:4px 0 0;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.card{background:#080d20;border:1px solid #1a2c68;border-radius:12px;overflow:hidden;box-shadow:0 8px 20px #0005;min-width:0}
+.art{height:125px;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;overflow:hidden;background:radial-gradient(circle at 50% 35%,var(--glow,#147bff),#071c62 54%,#030718 100%)}
+.art:before,.art:after{content:"";position:absolute;border:2px solid #65dcff55;border-radius:50%;width:135px;height:135px;transform:rotate(35deg)}.art:after{width:175px;height:65px;transform:rotate(-28deg)}
+.art .emoji{position:absolute;top:8px;left:10px;font-size:27px;z-index:1;filter:drop-shadow(0 3px 5px #000)}
+.art strong{position:relative;z-index:1;font-size:19px;line-height:1.05;font-weight:1000;text-shadow:0 3px 8px #000;overflow-wrap:anywhere}.art strong small{display:block;color:#00caff;font-size:14px;margin-top:4px}
+.info{padding:11px}.info h3{font-size:13px;line-height:1.25;margin:0 0 7px;min-height:32px}.meta{color:#aab8db;font-size:10px;min-height:25px}.price{font-size:18px;font-weight:1000;margin:7px 0;color:#fff}.price small{font-size:10px;color:#aab8db;font-weight:500}.buy{width:100%;border:0;border-radius:8px;background:linear-gradient(90deg,#073bff,#075fff);padding:10px;color:white;font-weight:900;font-size:12px;cursor:pointer}.buy:active{transform:scale(.98)}
+.count{color:#8ea7e6;font-size:11px;font-weight:700}
+.empty{display:none;padding:22px;text-align:center;color:#b7c6e8;border:1px dashed #2450b9;border-radius:12px}
+.note{border:1px solid #174cff;background:#06103a;border-radius:12px;padding:14px;color:#bdcbee;font-size:12px;line-height:1.5}
+footer{text-align:center;color:#8e9bbd;border-top:1px solid #14265b;padding:25px 15px;margin-top:40px;font-size:11px}
+.float{position:fixed;right:12px;bottom:24px;z-index:12;display:grid;gap:8px}.float a{width:43px;height:43px;border-radius:13px;background:#073bff;display:grid;place-items:center;font-size:20px;box-shadow:0 4px 15px #001d9d99}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#102b70;border:1px solid #3575ff;padding:10px 15px;border-radius:9px;display:none;z-index:40;font-size:12px;max-width:90%;text-align:center}
+@media(min-width:650px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.art{height:155px}}
+@media(min-width:950px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.art{height:165px}}
+</style></head>
+<body>
+<div class="top">🌊 BLOX SEAS BRASIL • CATÁLOGO DE FRUTAS E GAMEPASSES</div>
+<header><nav class="nav"><button onclick="document.getElementById('categorias').scrollIntoView()">☰</button><a class="brand" href="#">BLOX <span>SEAS</span><small>BRASIL</small></a><div class="navright"><span class="online"><i></i> Online</span><button onclick="showToast('Carrinho demonstrativo: o checkout ainda será configurado')">🛒</button></div></nav></header>
+<main class="wrap">
+<section class="hero"><div class="hero-inner"><span class="tag">⚡ LOJA GAMER • CATÁLOGO ATUALIZADO</span><h1>ENCONTRE SUA<br><span>PRÓXIMA FRUTA</span></h1><p>Explore frutas permanentes e gamepasses de Blox Fruits e Vox Seas. Pesquise pelo nome ou escolha uma categoria.</p></div></section>
+<div class="search">⌕ <input id="q" placeholder="Pesquisar frutas, gamepasses..." oninput="filterCards()"></div>
+<div class="tabs" id="categorias">
+<button class="active" onclick="showSection('all',this)">Tudo</button>
+<button onclick="showSection('blox-perm',this)">Blox Fruits • Perm</button>
+<button onclick="showSection('blox-pass',this)">Blox Fruits • Gamepasses</button>
+<button onclick="showSection('vox-perm',this)">Vox Seas • Perm</button>
+<button onclick="showSection('vox-pass',this)">Vox Seas • Gamepasses</button>
+</div>
+<div class="section" data-section="blox-perm"><div class="section-head"><div><h2>🍈 Blox Fruits — Frutas Permanentes</h2><p>Referência de preço oficial em Robux dentro do jogo</p></div><span class="count">42 frutas</span></div><div class="grid" id="bloxFruits"></div></div>
+<div class="section" data-section="blox-pass"><div class="section-head"><div><h2>🎟️ Blox Fruits — Gamepasses</h2><p>Passes de utilidade e progressão</p></div><span class="count">5 itens listados</span></div><div class="grid" id="bloxPasses"></div></div>
+<div class="section" data-section="vox-perm"><div class="section-head"><div><h2>🌊 Vox Seas — Frutas Permanentes</h2><p>Catálogo de frutas permanentes</p></div><span class="count">16 frutas</span></div><div class="grid" id="voxFruits"></div></div>
+<div class="section" data-section="vox-pass"><div class="section-head"><div><h2>⚡ Vox Seas — Gamepasses</h2><p>Passes de utilidade atualmente listados como disponíveis</p></div><span class="count">5 itens listados</span></div><div class="grid" id="voxPasses"></div></div>
+<div class="empty" id="empty">Nenhum produto encontrado. Tente outra pesquisa.</div>
+<div class="note">ℹ️ As artes desta versão são ilustrações próprias de catálogo, não imagens oficiais dos jogos. Preços em Robux são referências do jogo, não preços de venda em reais. A disponibilidade pode mudar. Os botões ainda são demonstrativos: precisamos cadastrar seus preços, estoque e link de atendimento antes de receber pedidos.</div>
+</main>
+<div class="float"><a href="#contato" onclick="showToast('Adicione aqui o link do Discord da loja')">◉</a><a href="#contato" onclick="showToast('Adicione aqui o WhatsApp da loja')">☏</a></div>
+<footer id="contato">© 2026 BLOX SEAS BRASIL • Loja independente, não afiliada à Roblox.<br>Não informe sua senha Roblox a ninguém.</footer>
+<div class="toast" id="toast"></div>
+<script>
+const bloxFruits=[
+['Rocket',50,'🚀'],['Spin',75,'🌀'],['Blade',100,'⚔️'],['Spring',180,'🌀'],['Bomb',220,'💣'],['Smoke',250,'💨'],['Spike',380,'🌵'],['Flame',550,'🔥'],['Ice',750,'❄️'],['Sand',850,'🏜️'],['Dark',950,'🌑'],['Eagle',975,'🦅'],['Diamond',1000,'💎'],['Light',1100,'✨'],['Rubber',1200,'🟣'],['Ghost',1275,'👻'],['Magma',1300,'🌋'],['Quake',1500,'🌎'],['Buddha',1650,'🧘'],['Love',1700,'💗'],['Creation',1750,'🧪'],['Spider',1800,'🕸️'],['Sound',1900,'🎵'],['Phoenix',2000,'🔥'],['Portal',2000,'🌀'],['Lightning',2100,'⚡'],['Pain',2200,'💥'],['Blizzard',2250,'🌨️'],['Gravity',2300,'🪐'],['Mammoth',2350,'🦣'],['T-Rex',2350,'🦖'],['Shadow',2425,'🌘'],['Venom',2450,'☠️'],['Gas',2500,'☁️'],['Spirit',2550,'👻'],['Dough',2400,'🍩'],['Tiger',3000,'🐅'],['Yeti',3000,'❄️'],['Magnet',3500,'🧲'],['Kitsune',4000,'🦊'],['Control',4000,'🎛️'],['Dragon',5000,'🐉']
+];
+const bloxPasses=[
+['Fruit Notifier',2700,'🔔','Avisa quando uma fruta aparece no servidor.'],
+['2x Money',450,'💰','Dobra o dinheiro recebido em missões e NPCs.'],
+['2x Mastery',450,'⭐','Dobra a maestria recebida.'],
+['Fast Boats',350,'🚤','Desbloqueia barcos especiais mais rápidos.'],
+['2x Boss Drops',350,'🎁','Dobra a chance de itens derrubados por chefes.']
+];
+const voxFruits=[
+['Toxina / Poison','Consultar','☠️'],['Zen','Consultar','🧘'],['Órbita / Orbit','Consultar','🪐'],['Espelho / Mirror','Consultar','🪞'],['Peso / Weight','Consultar','🪨'],['Divisão / Divide','Consultar','➗'],['Explosão / Boom','Consultar','💥'],['Brilho / Shine','Consultar','✨'],['Vulcânico / Vulcanic','Consultar','🌋'],['Proteção / Protection','Consultar','🛡️'],['Espinho / Thorn','Consultar','🌵'],['Poeira / Dust','Consultar','🌪️'],['Labareda / Blaze','Consultar','🔥'],['Congelado / Frozen','Consultar','❄️'],['Eclipse','Consultar','🌘'],['Haze','Consultar','🌫️']
+];
+const voxPasses=[
+['Notificador de Frutas / Fruit Notifier','1.000 Robux','🔔','Notifica quando uma fruta aparece.'],
+['Servidor Privado Permanente','800 Robux','🏝️','Permite criar um servidor privado permanente.'],
+['Barco de Caixão / Coffin Boat','500 Robux','⛵','Desbloqueia o barco Coffin Boat.'],
+['2x Maestria / 2x Mastery','450 Robux','⭐','Dobra a maestria recebida.'],
+['Barco Striker / Striker Boat','400 Robux','🚤','Desbloqueia o barco Striker.']
+];
+function card(name,price,emoji,desc,game){let robux=typeof price==='number';return `<article class="card" data-search="${(name+' '+game+' '+desc).toLowerCase()}"><div class="art" style="--glow:${['#126bff','#702bdf','#087f9e','#b45b12'][Math.floor(Math.random()*4)]}"><span class="emoji">${emoji}</span><strong>${name}<small>${game}</small></strong></div><div class="info"><h3>${name}</h3><div class="meta">${desc||'Fruta permanente • fica disponível na conta'}</div><div class="price">${robux?price.toLocaleString('pt-BR')+' Robux':price}</div><button class="buy" onclick="showToast('Produto demonstrativo. Cadastre o preço e o contato para ativar pedidos.')">CONSULTAR PRODUTO</button></div></article>`}
+document.getElementById('bloxFruits').innerHTML=bloxFruits.map(x=>card(x[0],x[1],x[2],'Fruta permanente • preço de referência no jogo','BLOX FRUITS')).join('');
+document.getElementById('bloxPasses').innerHTML=bloxPasses.map(x=>card(x[0],x[1],x[2],x[3],'BLOX FRUITS • GAMEPASS')).join('');
+document.getElementById('voxFruits').innerHTML=voxFruits.map(x=>card(x[0],x[1],x[2],'Fruta permanente • consulte preço e disponibilidade','VOX SEAS')).join('');
+document.getElementById('voxPasses').innerHTML=voxPasses.map(x=>card(x[0],x[1],x[2],x[3],'VOX SEAS • GAMEPASS')).join('');
+function filterCards(){let q=document.getElementById('q').value.toLowerCase(),shown=0;document.querySelectorAll('.card').forEach(c=>{let ok=c.dataset.search.includes(q);c.style.display=ok?'':'none';if(ok)shown++});document.getElementById('empty').style.display=shown?'none':'block'}
+function showSection(id,btn){document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.querySelectorAll('.section').forEach(s=>s.style.display=(id==='all'||s.dataset.section===id)?'':'none');document.getElementById('q').value='';filterCards()}
+function showToast(msg){let t=document.getElementById('toast');t.textContent=msg;t.style.display='block';clearTimeout(window.tt);window.tt=setTimeout(()=>t.style.display='none',2800)}
+</script></body></html>
